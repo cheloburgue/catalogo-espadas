@@ -99,7 +99,7 @@
 const $=id=>document.getElementById(id);
 const items=[
  ...PISTOLAS.map(p=>({sec:"pis",title:p.titulo,code:p.codigo.replace("PIS-",""),p,
-   full:f=>`pistolas/fotos/${encodeURIComponent(f)}.jpg`,mini:f=>`pistolas/mini/${encodeURIComponent(f)}.webp`,fotos:p.fotos,cov:false})),
+   full:f=>`pistolas/fotos/${encodeURIComponent(f)}.jpg?v=2`,mini:f=>`pistolas/mini/${encodeURIComponent(f)}.webp?v=2`,fotos:p.fotos,cov:false})),
  ...CATALOGO.map(c=>({sec:"esp",title:c.titulo,code:"Modelo "+c.id,
    full:f=>`fotos/${encodeURIComponent(c.carpeta)}/${f}.jpg`,mini:f=>`mini/${encodeURIComponent(c.carpeta)}/${f}.webp`,fotos:c.fotos,cov:true}))
 ];
