@@ -106,7 +106,7 @@ const items=[
 const SEC=[["all","Todo"],["pis","Pistolas y revólveres"],["esp","Espadas y sables"]];
 const S={sec:"all",tipo:"",uso:"",estado:"",fab:""};
 const nrm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
-const pv=k=>[...new Set(PISTOLAS.map(p=>p[k]).filter(Boolean))].sort((a,b)=>a==="Sin marca"?1:b==="Sin marca"?-1:a.localeCompare(b,"es"));
+const pv=k=>[...new Set(PISTOLAS.map(p=>p[k]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
 const cnt=s=>items.filter(i=>s==="all"||i.sec===s).length;
 function tabs(){
   $("tabs").innerHTML=SEC.map(([k,l])=>`<button class="tab${S.sec===k?" on":""}" role="tab" aria-selected="${S.sec===k}" data-s="${k}">${l}<span>${cnt(k)}</span></button>`).join("");
@@ -126,12 +126,12 @@ function render(){
   const list=items.filter(i=>(S.sec==="all"||i.sec===S.sec)&&
     (!i.p||((!S.tipo||i.p.tipo===S.tipo)&&(!S.uso||i.p.uso===S.uso)&&(!S.estado||i.p.estado===S.estado)&&(!S.fab||i.p.fabricante===S.fab)))&&
     (!(S.tipo||S.uso||S.estado||S.fab)||i.p)&&
-    (!t||nrm([i.title,i.code,i.p?i.p.fabricante+" "+i.p.tipo:"espada sable"].join(" ")).includes(t)));
+    (!t||nrm([i.title,i.code,i.p?(i.p.fabricante||"")+" "+i.p.tipo:"espada sable"].join(" ")).includes(t)));
   $("count").textContent=list.length+(list.length===1?" pieza":" piezas");
   $("grid").innerHTML=list.length?"":'<div class="empty">No hay piezas con esos filtros.</div>';
   list.forEach(i=>{
     const p=i.p,b=document.createElement("button");b.className="card";
-    const sub=p?`${p.fabricante} · ${p.tipo}`:"Espada / sable";
+    const sub=p?[p.fabricante,p.tipo].filter(Boolean).join(" · "):"Espada / sable";
     const tags=p?`${p.uso?`<span class="tag${p.uso==="Funcional"?" f":""}">${p.uso}</span>`:""}${p.estado?`<span class="tag">${p.estado}</span>`:""}`:"";
     b.innerHTML=`<div class="ph"><img loading="lazy" class="${i.cov?"cov":""}" alt="${i.title}" src="${i.mini(i.fotos[0])}">${i.fotos.length>1?`<span class="n">${i.fotos.length} fotos</span>`:""}</div><div class="b"><div class="tt">${i.title}</div><div class="mt">${sub} · ${i.code}</div>${tags?`<div class="tags">${tags}</div>`:""}</div>`;
     b.onclick=()=>open(i);$("grid").appendChild(b);

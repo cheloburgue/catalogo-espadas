@@ -3,7 +3,6 @@ const PISTOLAS=[
   "codigo": "PIS-ARM-0057",
   "titulo": "Pistola",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "fotos": [
    "PIS-ARM-0057_PIS-ARM-0057"
   ]
@@ -35,7 +34,6 @@ const PISTOLAS=[
   "codigo": "PIS-CBG-0053",
   "titulo": "Pistola",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "fotos": [
    "PIS-CBG-0053_IMG_5597"
   ]
@@ -155,7 +153,6 @@ const PISTOLAS=[
   "codigo": "PIS-EMG-0052",
   "titulo": "Pistola",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "fotos": [
    "PIS-EMG-0052_ARM_1"
   ]
@@ -164,7 +161,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0007",
   "titulo": "Revólver de exhibición",
   "tipo": "Revólver",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0007_IMG_4770",
@@ -176,7 +172,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0008",
   "titulo": "Revólver de exhibición",
   "tipo": "Revólver",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0008_IMG_4749",
@@ -188,7 +183,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0009",
   "titulo": "Revólver de exhibición",
   "tipo": "Revólver",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0009_IMG_4763",
@@ -213,7 +207,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0011",
   "titulo": "BKA98",
   "tipo": "Revólver",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0011_IMG_4767",
@@ -225,7 +218,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0012",
   "titulo": "PYTHON 357 MAGNUM BL",
   "tipo": "Revólver",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0012_IMG_4743",
@@ -237,7 +229,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0013",
   "titulo": "BKA218/48",
   "tipo": "Revólver",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0013_IMG_4765",
@@ -249,7 +240,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0025",
   "titulo": "Luger",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0025_IMG_4655",
@@ -260,7 +250,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0026",
   "titulo": "Luger",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0026_IMG_5495",
@@ -271,7 +260,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0027",
   "titulo": "pistole kal 7.65-mod ppk",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0027_IMG_5497"
@@ -283,7 +271,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0028",
   "titulo": "720 p-60 luger parabellum",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0028_IMG_5498"
@@ -295,7 +282,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0029",
   "titulo": "Luger Gesichert",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Funcional",
   "fotos": [
    "PIS-EXB-0029_IMG_4670",
@@ -307,7 +293,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0033",
   "titulo": "BKA221",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0033_IMG_5662",
@@ -320,7 +305,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0035",
   "titulo": "Antigua",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0035_IMG_4993",
@@ -332,7 +316,6 @@ const PISTOLAS=[
   "codigo": "PIS-EXB-0036",
   "titulo": "Antigua Española",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Solo exhibición",
   "fotos": [
    "PIS-EXB-0036_IMG_5012",
@@ -368,7 +351,6 @@ const PISTOLAS=[
   "codigo": "PIS-GEN-0008",
   "titulo": "Air Co2",
   "tipo": "Revólver",
-  "fabricante": "Sin marca",
   "uso": "Funcional",
   "fotos": [
    "PIS-GEN-0008_IMG_4734",
@@ -380,7 +362,6 @@ const PISTOLAS=[
   "codigo": "PIS-GEN-0017",
   "titulo": "AirSoft, pendiente modelo, estilo Black Leopard Eye / Airsoft",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Funcional",
   "fotos": [
    "PIS-GEN-0017_IMG_4694",
@@ -393,7 +374,6 @@ const PISTOLAS=[
   "codigo": "PIS-GEN-0031",
   "titulo": "Tipo Wlather PPK AG",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Funcional",
   "fotos": [
    "PIS-GEN-0031_IMG_5651",
@@ -402,9 +382,8 @@ const PISTOLAS=[
  },
  {
   "codigo": "PIS-GEN-0043",
-  "titulo": "Revólver Sin marca",
+  "titulo": "Revólver",
   "tipo": "Revólver",
-  "fabricante": "Sin marca",
   "uso": "Funcional",
   "fotos": [
    "PIS-GEN-0043_revolver_2"
@@ -415,7 +394,6 @@ const PISTOLAS=[
   "codigo": "PIS-GEN-0047",
   "titulo": "Marca no identificada",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Funcional",
   "fotos": [
    "PIS-GEN-0047_IMG_5627"
@@ -485,7 +463,6 @@ const PISTOLAS=[
   "codigo": "PIS-KCO-0051",
   "titulo": "Pistola",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "fotos": [
    "PIS-KCO-0051_ARM_2"
   ]
@@ -494,7 +471,6 @@ const PISTOLAS=[
   "codigo": "PIS-KNA-0058",
   "titulo": "Pistola",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "fotos": [
    "PIS-KNA-0058_IMG_5630",
    "PIS-KNA-0058_IMG_5631"
@@ -515,7 +491,6 @@ const PISTOLAS=[
   "codigo": "PIS-LUG-0030",
   "titulo": "Air soft tipo Luger",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "uso": "Funcional",
   "fotos": [
    "PIS-LUG-0030_IMG_5008",
@@ -539,7 +514,6 @@ const PISTOLAS=[
   "codigo": "PIS-PTS-0056",
   "titulo": "Pistola",
   "tipo": "Pistola",
-  "fabricante": "Sin marca",
   "fotos": [
    "PIS-PTS-0056_PIS-PTS-0056"
   ]
