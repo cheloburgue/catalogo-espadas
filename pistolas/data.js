@@ -133,7 +133,6 @@ const PISTOLAS=[
   "fabricante": "Crosman",
   "uso": "Funcional",
   "fotos": [
-   "PIS-CRS-0001_IMG_5166",
    "PIS-CRS-0001_IMG_5168"
   ],
   "estado": "Usado - muy bueno"
