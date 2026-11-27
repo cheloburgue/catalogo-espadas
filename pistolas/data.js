@@ -1,5 +1,14 @@
 const PISTOLAS=[
  {
+  "codigo": "PIS-ARM-0057",
+  "titulo": "Pistola",
+  "tipo": "Pistola",
+  "fabricante": "Sin marca",
+  "fotos": [
+   "PIS-ARM-0057_PIS-ARM-0057"
+  ]
+ },
+ {
   "codigo": "PIS-AWC-0016",
   "titulo": "VX9 Compact Series Blowback Airsoft, Z80/FDE",
   "tipo": "Pistola",
@@ -21,6 +30,15 @@ const PISTOLAS=[
    "PIS-BER-0044_IMG_5596"
   ],
   "estado": "Usado - muy bueno"
+ },
+ {
+  "codigo": "PIS-CBG-0053",
+  "titulo": "Pistola",
+  "tipo": "Pistola",
+  "fabricante": "Sin marca",
+  "fotos": [
+   "PIS-CBG-0053_IMG_5597"
+  ]
  },
  {
   "codigo": "PIS-COL-0020",
@@ -84,6 +102,33 @@ const PISTOLAS=[
   "estado": "Usado - muy bueno"
  },
  {
+  "codigo": "PIS-COL-0053",
+  "titulo": "Pistola Colt",
+  "tipo": "Pistola",
+  "fabricante": "Colt",
+  "fotos": [
+   "PIS-COL-0053_IMG_5618"
+  ]
+ },
+ {
+  "codigo": "PIS-COL-0054",
+  "titulo": "Pistola Colt",
+  "tipo": "Pistola",
+  "fabricante": "Colt",
+  "fotos": [
+   "PIS-COL-0054_colt-1911"
+  ]
+ },
+ {
+  "codigo": "PIS-COL-0055",
+  "titulo": "Pistola Colt",
+  "tipo": "Pistola",
+  "fabricante": "Colt",
+  "fotos": [
+   "PIS-COL-0055_colt-1911-v2"
+  ]
+ },
+ {
   "codigo": "PIS-CRS-0001",
   "titulo": "CO2 AUTO Air Pistol",
   "tipo": "Pistola",
@@ -105,6 +150,15 @@ const PISTOLAS=[
    "PIS-CRS-0002_IMG_5170"
   ],
   "estado": "Usado - muy bueno"
+ },
+ {
+  "codigo": "PIS-EMG-0052",
+  "titulo": "Pistola",
+  "tipo": "Pistola",
+  "fabricante": "Sin marca",
+  "fotos": [
+   "PIS-EMG-0052_ARM_1"
+  ]
  },
  {
   "codigo": "PIS-EXB-0007",
@@ -428,6 +482,25 @@ const PISTOLAS=[
   "estado": "Usado - muy bueno"
  },
  {
+  "codigo": "PIS-KCO-0051",
+  "titulo": "Pistola",
+  "tipo": "Pistola",
+  "fabricante": "Sin marca",
+  "fotos": [
+   "PIS-KCO-0051_ARM_2"
+  ]
+ },
+ {
+  "codigo": "PIS-KNA-0058",
+  "titulo": "Pistola",
+  "tipo": "Pistola",
+  "fabricante": "Sin marca",
+  "fotos": [
+   "PIS-KNA-0058_IMG_5630",
+   "PIS-KNA-0058_IMG_5631"
+  ]
+ },
+ {
   "codigo": "PIS-KWA-0048",
   "titulo": "KWA M93R II Gas Blowback Airsoft Pistol – 3-Round Burst",
   "tipo": "Pistola",
@@ -461,6 +534,15 @@ const PISTOLAS=[
   ],
   "estado": "Usado - muy bueno",
   "accesorios": "2 pistolas, colores distintos"
+ },
+ {
+  "codigo": "PIS-PTS-0056",
+  "titulo": "Pistola",
+  "tipo": "Pistola",
+  "fabricante": "Sin marca",
+  "fotos": [
+   "PIS-PTS-0056_PIS-PTS-0056"
+  ]
  },
  {
   "codigo": "PIS-REC-0046",
@@ -500,6 +582,15 @@ const PISTOLAS=[
   "accesorios": "Caja, silenciador, balines"
  },
  {
+  "codigo": "PIS-SSO-0040",
+  "titulo": "Pistola Sig Sauer",
+  "tipo": "Pistola",
+  "fabricante": "Sig Sauer",
+  "fotos": [
+   "PIS-SSO-0040_IMG_5603"
+  ]
+ },
+ {
   "codigo": "PIS-SSO-0051",
   "titulo": "Sig Sauer airsoft p229 stainless elite",
   "tipo": "Pistola",
@@ -523,6 +614,15 @@ const PISTOLAS=[
    "PIS-UMX-0006_IMG_5179"
   ],
   "estado": "Usado - muy bueno"
+ },
+ {
+  "codigo": "PIS-UMX-0059",
+  "titulo": "Pistola Umarex",
+  "tipo": "Pistola",
+  "fabricante": "Umarex",
+  "fotos": [
+   "PIS-UMX-0059_IMG_5579"
+  ]
  },
  {
   "codigo": "PIS-WAL-0003",

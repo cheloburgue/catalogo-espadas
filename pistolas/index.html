@@ -103,7 +103,7 @@ function render(){
   $("grid").innerHTML=list.length?"":'<div class="empty">No hay modelos con esos filtros.</div>';
   list.forEach(p=>{
     const b=document.createElement("button");b.className="card";
-    b.innerHTML=`<div class="ph"><img loading="lazy" alt="${p.titulo}" src="${img("mini",p.fotos[0],"webp")}">${p.fotos.length>1?`<span class="n">${p.fotos.length} fotos</span>`:""}</div><div class="b"><div class="tt">${p.titulo}</div><div class="muted">${p.fabricante} · ${p.tipo}</div><span class="tag${p.uso==="Funcional"?" f":""}">${p.uso}</span>${p.estado?`<span class="tag">${p.estado}</span>`:""}</div>`;
+    b.innerHTML=`<div class="ph"><img loading="lazy" alt="${p.titulo}" src="${img("mini",p.fotos[0],"webp")}">${p.fotos.length>1?`<span class="n">${p.fotos.length} fotos</span>`:""}</div><div class="b"><div class="tt">${p.titulo} <span class="muted">· ${p.codigo.replace("PIS-","")}</span></div><div class="muted">${p.fabricante} · ${p.tipo}</div>${p.uso?`<span class="tag${p.uso==="Funcional"?" f":""}">${p.uso}</span>`:""}${p.estado?`<span class="tag">${p.estado}</span>`:""}</div>`;
     b.onclick=()=>open(p);$("grid").appendChild(b);
   });
 }
